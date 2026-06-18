@@ -2,6 +2,13 @@ node_modules
 dist
 dist-ssr
 *.local
+
+# TypeScript / Vite build artifacts
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+dev.log
+deverr.log
 .DS_Store
 android
 ios
